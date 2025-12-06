@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<button id="forgiveBtn">Click Me</button>
+
+<p id="response" class="hidden">
+    You are forgiven! 😊
+</p>
+
+<script>
+document.getElementById('forgiveBtn').addEventListener('click', function() {
+    document.getElementById('response').classList.remove('hidden');
+    this.style.display = 'none';
+});
+</script>
+
+</body>
+</html>
